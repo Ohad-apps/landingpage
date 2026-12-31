@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=390, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>נדל״ן פרימיום - דירות יוקרה להשקעה ומגורים</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="siteHeader" class="header">
+        <div class="header-inner">
+            <div id="logoMark" class="logo-mark" aria-label="לוגו החברה"></div>
+            <h1 id="siteTitle" class="site-title">נדל״ן פרימיום</h1>
+            <button id="navToggle" class="nav-toggle" aria-label="תפריט ניווט" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+        <nav id="mainNav" class="main-nav" aria-label="ניווט ראשי">
+            <a href="#properties" class="nav-link">נכסים</a>
+            <a href="#about" class="nav-link">אודות</a>
+            <a href="#contact" class="nav-link">צור קשר</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="heroSection" class="hero-section">
+            <div class="liquid-glass-bg" id="heroGlassBg"></div>
+            <canvas id="heroCanvas" class="hero-canvas" aria-label="אנימציית רקע"></canvas>
+            <div class="hero-content">
+                <h2 id="heroHeadline" class="hero-headline">השקעה חכמה מתחילה כאן</h2>
+                <p id="heroIdentity" class="hero-identity">דף נחיתה כולל liquid glass בשביל חברת נדלן מצליחה</p>
+                <p id="heroSubtext" class="hero-subtext">דירות יוקרה במיקומים המבוקשים ביותר בישראל. תשואה מובטחת, ניהול מלא, שקט נפשי.</p>
+                <div class="hero-stats" id="heroStats">
+                    <div class="stat-card">
+                        <span id="statProjects" class="stat-value">0</span>
+                        <span class="stat-label">פרויקטים פעילים</span>
+                    </div>
+                    <div class="stat-card">
+                        <span id="statUnits" class="stat-value">0</span>
+                        <span class="stat-label">יחידות נמסרו</span>
+                    </div>
+                    <div class="stat-card">
+                        <span id="statYield" class="stat-value">0%</span>
+                        <span class="stat-label">תשואה ממוצעת</span>
+                    </div>
+                    <div class="stat-card">
+                        <span id="statClients" class="stat-value">0</span>
+                        <span class="stat-label">לקוחות מרוצים</span>
+                    </div>
+                </div>
+                <button id="ctaButton" class="cta-button liquid-glass-btn">צפה בנכסים זמינים</button>
+            </div>
+        </section>
+
+        <section id="propertiesSection" class="properties-section">
+            <div class="section-header">
+                <h2 id="propertiesTitle" class="section-title">נכסים מובילים</h2>
+                <div class="filter-controls">
+                    <label for="cityFilter" class="filter-label">עיר:</label>
+                    <select id="cityFilter" class="filter-select liquid-glass-select">
+                        <option value="all">כל הערים</option>
+                        <option value="tel-aviv">תל אביב</option>
+                        <option value="jerusalem">ירושלים</option>
+                        <option value="haifa">חיפה</option>
+                        <option value="herzliya">הרצליה</option>
+                        <option value="netanya">נתניה</option>
+                    </select>
+                    <label for="priceRange" class="filter-label">טווח מחיר (₪):</label>
+                    <input type="range" id="priceRange" class="price-slider" min="1000000" max="10000000" value="5000000" step="100000" aria-label="טווח מחיר">
+                    <span id="priceValue" class="price-value">5,000,000 ₪</span>
+                </div>
+            </div>
+            <div id="propertiesGrid" class="properties-grid" role="list"></div>
+            <button id="loadMoreBtn" class="load-more-btn liquid-glass-btn">טען עוד נכסים</button>
+        </section>
+
+        <section id="aboutSection" class="about-section">
+            <div class="liquid-glass-bg" id="aboutGlassBg"></div>
+            <div class="about-content">
+                <h2 id="aboutTitle" class="section-title">למה לבחור בנו</h2>
+                <div class="features-grid" id="featuresGrid">
+                    <article class="feature-card liquid-glass-card">
+                        <div class="feature-icon" id="iconExperience"></div>
+                        <h3 class="feature-title">ניסיון של 20+ שנה</h3>
+                        <p class="feature-text">מובילים את שוק הנדל״ן הישראלי עם רקורד מוכח של הצלחות</p>
+                    </article>
+                    <article class="feature-card liquid-glass-card">
+                        <div class="feature-icon" id="iconTransparency"></div>
+                        <h3 class="feature-title">שקיפות מלאה</h3>
+                        <p class="feature-text">כל הנתונים, המספרים והסיכונים מוצגים בפניך בגלוי</p>
+                    </article>
+                    <article class="feature-card liquid-glass-card">
+                        <div class="feature-icon" id="iconManagement"></div>
+                        <h3 class="feature-title">ניהול נכסים מלא</h3>
+                        <p class="feature-text">מהשכרה ועד תחזוקה - אנחנו דואגים להכל</p>
+                    </article>
+                    <article class="feature-card liquid-glass-card">
+                        <div class="feature-icon" id="iconReturns"></div>
+                        <h3 class="feature-title">תשואה מובטחת</h3>
+                        <p class="feature-text">מודלים מוכחים עם תשואה שנתית של 4-8%</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contactSection" class="contact-section">
+            <h2 id="contactTitle" class="section-title">צור קשר</h2>
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-row">
+                    <label for="contactName" class="form-label">שם מלא <span class="required" aria-hidden="true">*</span></label>
+                    <input type="text" id="contactName" class="form-input liquid-glass-input" required autocomplete="name" placeholder="שם מלא">
+                    <span id="nameError" class="error-message" aria-live="polite"></span>
+                </div>
+                <div class="form-row">
+                    <label for="contactPhone" class="form-label">טלפון <span class="required" aria-hidden="true">*</span></label>
+                    <input type="tel" id="contactPhone" class="form-input liquid-glass-input" required autocomplete="tel" placeholder="050-1234567">
+                    <span id="phoneError" class="error-message" aria-live="polite"></span>
+                </div>
+                <div class="form-row">
+                    <label for="contactEmail" class="form-label">אימייל</label>
+                    <input type="email" id="contactEmail" class="form-input liquid-glass-input" autocomplete="email" placeholder="email@example.com">
+                    <span id="emailError" class="error-message" aria-live="polite"></span>
+                </div>
+                <div class="form-row">
+                    <label for="contactInterest" class="form-label">תחום עניין</label>
+                    <select id="contactInterest" class="form-select liquid-glass-select">
+                        <option value="">בחר תחום עניין</option>
+                        <option value="investment">השקעה בנדל״ן</option>
+                        <option value="residence">מגורים</option>
+                        <option value="rental">השכרה</option>
+                        <option value="consultation">ייעוץ חינם</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <label for="contactMessage" class="form-label">הודעה</label>
+                    <textarea id="contactMessage" class="form-textarea liquid-glass-input" rows="4" placeholder="ספר לנו מה אתה מחפש..."></textarea>
+                </div>
+                <button type="submit" id="submitBtn" class="submit-btn liquid-glass-btn">שלח פנייה</button>
+                <p id="formStatus" class="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer id="siteFooter" class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo-mark" id="footerLogo"></div>
+                <p class="footer-tagline">נדל״ן פרימיום - השקעה חכמה, עתיד בטוח</p>
+            </div>
+            <nav class="footer-nav" aria-label="קישורים שימושיים">
+                <a href="#properties" class="footer-link">נכסים</a>
+                <a href="#about" class="footer-link">אודות</a>
+                <a href="#contact" class="footer-link">צור קשר</a>
+                <a href="#privacy" class="footer-link">מדיניות פרטיות</a>
+                <a href="#terms" class="footer-link">תנאי שימוש</a>
+            </nav>
+            <div class="footer-contact">
+                <p class="footer-contact-item">📞 <span dir="ltr">03-1234567</span></p>
+                <p class="footer-contact-item">✉️ <span dir="ltr">info@premium-realestate.co.il</span></p>
+                <p class="footer-contact-item">📍 תל אביב, רוטשילד 22</p>
+            </div>
+        </div>
+        <p id="copyright" class="copyright">© 2024 נדל״ן פרימיום. כל הזכויות שמורות.</p>
+    </footer>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
